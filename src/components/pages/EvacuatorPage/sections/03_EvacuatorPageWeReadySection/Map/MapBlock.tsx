@@ -172,10 +172,10 @@ const MapBlock = () => {
         if (isSizeControlling) {
             window.removeEventListener('touchmove', handleTouchMove)
             window.addEventListener('touchmove', handleTouchMoveSizing)
-            isMobile ? document.body.style.overflow = 'hidden' : 1
+            isMobile ? document.body.style.overflowY = 'hidden' : 1
 
             return () => {
-                document.body.style.overflow = 'auto'
+                document.body.style.overflowY = 'auto'
                 window.removeEventListener('touchmove', handleTouchMoveSizing)
             }
         }
@@ -183,12 +183,12 @@ const MapBlock = () => {
 
     function startGrabbing() {
         setIsGrabbing(true)
-        isMobile ?  document.body.style.overflow = 'hidden' : 2
+        isMobile ?  document.body.style.overflowY = 'hidden' : 2
     }
 
     function stopGrabbing() {
         setIsGrabbing(false)
-        document.body.style.overflow = 'auto'
+        document.body.style.overflowY = 'auto'
     }
 
     const handleMouseDown = (e: React.MouseEvent) => {
