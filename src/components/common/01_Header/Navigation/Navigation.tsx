@@ -87,7 +87,7 @@ const NavigationLink = ({ link, isSubmenu, className }: NavigationLinkProps) => 
         <div {...props} className={[className || '', styles.link__body].join(' ')}>
             {!link.url.includes('null')
                 ?
-                <a onClick={clickHandler} target={!isHashLink ? '_blank' : '_self'}
+                <a onClick={clickHandler} target={'_self'}
                     className={[styles.link, isSubmenu ? styles.sub : ''].join(' ')}
                     href={MAIN_DOMAIN + link.url}>{link.label}
                     <span
