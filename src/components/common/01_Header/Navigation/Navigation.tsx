@@ -7,6 +7,7 @@ import arrow from '../images/nav-arrow.svg'
 import { AllWpMenuItemNode } from "../../../../types/types";
 import { usePost } from "../../../../hooks/usePost";
 import { withAssetPrefix } from "gatsby";
+import {MAIN_DOMAIN} from "../../../../config";
 
 type NavigationProps = {
     isOpen?: boolean,
@@ -88,7 +89,7 @@ const NavigationLink = ({ link, isSubmenu, className }: NavigationLinkProps) => 
                 ?
                 <a onClick={clickHandler} target={!isHashLink ? '_blank' : '_self'}
                     className={[styles.link, isSubmenu ? styles.sub : ''].join(' ')}
-                    href={!isContactLink ? link.url : isBottomAvailable ? link.url : '#cards'}>{link.label}
+                    href={MAIN_DOMAIN + link.url}>{link.label}
                     <span
                         className={[styles.link__pseudo, isSubmenu ? styles.sub : ''].join(' ')}>{link.label}</span>
                 </a>

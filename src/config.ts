@@ -1,4 +1,6 @@
 export const BASE_URL = process.env.BASE_URL ? process.env.BASE_URL + '/' : ''
+
+export const MAIN_DOMAIN = "https://angelclub.ru"
 // export const EMAIL = 'naradadasosmi@gmail.com'
 
 // export const EMAIL_SECOND = 'brajbas3@gmail.com'

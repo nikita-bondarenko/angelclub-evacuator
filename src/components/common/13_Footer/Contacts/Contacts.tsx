@@ -11,6 +11,7 @@ import ContactItem from "./ContactItem/ContactItem";
 import {stack} from "../../../../hooks/useClassName";
 import {ignore} from "gatsby/dist/schema/infer/inference-metadata";
 import {AllWpMenuItemNode} from "../../../../types/types";
+import {MAIN_DOMAIN} from "../../../../config";
 
 const PhoneListItem = ({
                            footerPhonesIkonka,
@@ -53,7 +54,7 @@ const NavItem = ({label, childItems, url}: AllWpMenuItemNode) => {
         {!!childItems?.nodes.length && <ul className={styles.nav__subList}>
             {
                 childItems?.nodes.map(({url, label}, index) => <li key={index} className={styles.nav__subItem}>
-                <a target={url.includes('#') ?  '_self' : '_blank'}  className={stack(styles.nav__sub, styles.nav__link)} href={url}>{label}</a>
+                <a target={'_self'}  className={stack(styles.nav__sub, styles.nav__link)} href={MAIN_DOMAIN + url}>{label}</a>
             </li>)}
         </ul>}
     </li>
