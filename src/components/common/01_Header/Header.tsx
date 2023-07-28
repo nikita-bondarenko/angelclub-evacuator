@@ -43,7 +43,7 @@ const {isClient, key} = useIsClient()
     return (
         <div key={key} className={[styles.header].join(' ')}>
             <div className={[styles.header__body, 'container'].join(' ')}>
-             <a href={header?.header?.hrefDlyaKnopkiLogotipa} target={'_blank'}
+             <a href={ header?.header?.hrefDlyaKnopkiLogotipa} target={'_self'}
                     className={[styles.header__logo, styles.logo].join(' ')}>
                     {logo && <GatsbyImage className={[styles.logo__image].join(' ')} image={logo}
                                           alt={'Логотип'}></GatsbyImage>}
