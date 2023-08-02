@@ -23,7 +23,7 @@ const PhoneButton = ({className}: { className?: string }) => {
     if (!header?.header?.hrefKnopkiVyzova) return null
 
     return (
-        <a className={[styles.phone, isDark ? styles.dark : ''].join(' ')}
+        <a className={[styles.phone, isDark ? styles.dark : '', className].join(' ')}
            href={header?.header?.hrefKnopkiVyzova}>
             <div className={styles.phone__back}></div>
             <div className={styles.phone__content}>
@@ -35,11 +35,11 @@ const PhoneButton = ({className}: { className?: string }) => {
                 {header?.header?.tekstKnopkiVyzova}
             </div>
             <div className={styles.icon}>
-                {width >= 1300 && <svg className={styles.svg} width="226" height="60" viewBox="0 0 226 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                {width >= 1299 && <svg className={styles.svg} width="226" height="60" viewBox="0 0 226 60" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="226" height="60" rx="8" fill="#F0FA00"/>
                 </svg>
                 }
-                {(width < 1300 && width >= 1200) && <svg className={styles.svg} width="160" height="45" viewBox="0 0 160 45" fill="none"
+                {(width < 1299 && width >= 1200) && <svg className={styles.svg} width="160" height="45" viewBox="0 0 160 45" fill="none"
                                          xmlns="http://www.w3.org/2000/svg">
                     <rect width="160" height="45" rx="8" fill="none"/>
                 </svg>}
@@ -53,8 +53,8 @@ const PhoneButton = ({className}: { className?: string }) => {
                          xmlns="http://www.w3.org/2000/svg">
                         <rect width="148" height="35" rx="4" fill="none"/>
                     </svg>}
-                {width < 480 && <svg className={styles.svg} width="139" height="30" viewBox="0 0 139 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="139" height="30" rx="4" fill="none"/>
+                {width < 480 && <svg className={styles.svg} width="120" height="35" viewBox="0 0 120 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="35" rx="4" fill="none"/>
                 </svg>}
             </div>
         </a>

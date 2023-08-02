@@ -50,13 +50,17 @@ const {isClient, key} = useIsClient()
                     <span className={[styles.logo__title].join(' ')}>{header?.header?.tekstLogotipa}</span>
                 </a>
                 <Navigation  isOpen={isNavOpen}></Navigation>
-                <button onClick={barClickHandler} className={styles.button}>
-                    <svg className={[styles.button__images].join(' ')} viewBox="0 0 17 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect y="9.625" width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
-                        <rect y="4.8125" width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
-                        <rect width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
-                    </svg>
-                </button>
+                <div className={styles.right}>
+                    <PhoneButton className={styles.phoneButton}></PhoneButton>
+
+                    <button onClick={barClickHandler} className={styles.button}>
+                        <svg className={[styles.button__images].join(' ')} viewBox="0 0 17 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect y="9.625" width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
+                            <rect y="4.8125" width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
+                            <rect width="16.5" height="1.375" rx="0.6875" fill="#4D4D4D"/>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </div>
 
