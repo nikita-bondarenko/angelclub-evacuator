@@ -127,7 +127,7 @@ const Navigation = ({ isOpen }: NavigationProps) => {
                             link={link}></NavigationLink>
                     </li>)}
                 </ul>
-                <PhoneButton></PhoneButton>
+                <PhoneButton className={styles.phoneButton}></PhoneButton>
             </div>
 
         </nav>)
