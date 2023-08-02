@@ -5,6 +5,7 @@ import {navLinks} from "./config";
 import {useGlobalContext} from "../../../context/context";
 
 import {StaticImage, GatsbyImage, GatsbyImageProps, getImage} from "gatsby-plugin-image";
+import PhoneButton from './PhoneButton/PhoneButton';
 
 import {useImage} from "../../../hooks/useImage";
 import useIsClient from "../../../hooks/useIsClient";
